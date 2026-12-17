@@ -1,0 +1,7 @@
+# berkas upload-an siswa jangan ikut ke GitHub (kecuali file contoh)
+uploads/*
+!uploads/.htaccess
+!uploads/contoh_*
+!uploads/foto/
+uploads/foto/*
+!uploads/foto/contoh_*
